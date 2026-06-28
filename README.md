@@ -1,3 +1,4 @@
+Project Url : https://markspredictor-gtmgzngm3hzio65sdfskfh.streamlit.app/
 # Student Marks Prediction Using Machine Learning
 
 A beginner-friendly AI/ML mini project that predicts a student's marks
